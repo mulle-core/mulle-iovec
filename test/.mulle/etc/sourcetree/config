@@ -1,0 +1,1 @@
+mulle-iovec;${MULLE__IOVEC_NODETYPE:-tar};no-all-load,no-cmake-loader,no-cmake-searchpath,no-import;D098650A-5DAA-4FE2-83D0-833B8D133401;${MULLE__IOVEC_URL:-https://github.com/mulle-core/mulle-iovec/archive/${MULLE_TAG}.tar.gz};${MULLE__IOVEC_BRANCH};${MULLE__IOVEC_TAG:-latest-0.8};;
