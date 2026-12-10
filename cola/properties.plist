@@ -10,6 +10,7 @@
       repo="mulle-iovec";
       homepage="https://github.com/mulle-core/mulle-iovec";
       license="BSD-3-Clause";
+      version="0.8.1";
    };
    dependencies =
    (
